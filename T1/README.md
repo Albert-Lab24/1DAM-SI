@@ -195,7 +195,7 @@ practica_bash
 ├── copias
 └── temporal
 ```
-
+apt install tree
 Si aparece `command not found`, significa que `tree` no está instalado en ese entorno. El documento de ejercicios lo utiliza, pero no garantiza que esté instalado en todos los sistemas.
 
 ---
