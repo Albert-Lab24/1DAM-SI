@@ -10,9 +10,6 @@ groupadd disenio
 groupadd desarrollo
 groupadd administracion
 useradd -m -g desarrollo ana
-useradd -m -g
-useradd -m -g
-useradd -m -g
 usermod -s /bin/bash ana
 su ana
 cd ..
@@ -21,3 +18,4 @@ exit
 cd techsolutions/
 su ana
 ls -la
+exit
